@@ -1,0 +1,22 @@
+{
+    "name": "yourcompany/elastic-sender",
+    "description": "Bulk HTML email sender using the Elastic Email REST API v4 with a MySQL-backed async queue.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.0",
+        "ext-pdo": "*",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "ext-dom": "*",
+        "tijsverkoyen/css-to-inline-styles": "^2.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "ElasticSender\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
